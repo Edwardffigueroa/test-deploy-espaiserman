@@ -51,7 +51,7 @@ export default function renderActiveGame({ roomCode } = {}) {
     <div class="screen active">
       <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 16px;">
         <div style="display:flex; align-items:center; gap:8px; background:#FFE28A; padding:8px 16px; border-radius:16px;">
-          <img src="/assets/images/Group 19453.png" alt="coin" style="width:24px; height:24px;">
+          <img src="./assets/images/Group 19453.png" alt="coin" style="width:24px; height:24px;">
           <span style="font-weight:800; color:#1e3a8a; font-size:16px;">${
 						window.memoryState.currentUserCoins || 1000
 					}</span>

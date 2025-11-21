@@ -37,7 +37,7 @@ const savedBgColor = localStorage.getItem('currentUserBgColor');
 if (savedUser) {
   memoryState.currentUser = savedUser;
   if (savedCoins) memoryState.currentUserCoins = parseInt(savedCoins);
-  memoryState.currentUserAvatar = savedAvatar || '/assets/images/Group 4.png';
+  memoryState.currentUserAvatar = savedAvatar || './assets/images/Group 4.png';
   memoryState.currentUserBgColor = savedBgColor || '#F9D648';
   route = { path: "/main", data: {} };
 } else {

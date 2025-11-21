@@ -15,7 +15,7 @@ export default function renderMapScreen({ category, participants, timePerQuestio
         </div>
         
         <div id="map" style="width:100%; height:400px; background:#1e3a8a; border-radius:16px; position:relative; overflow:hidden; margin:16px 0;">
-          <div style="position:absolute; inset:0; background:url('/assets/images/icesi-map.jpg') center/cover no-repeat;">
+          <div style="position:absolute; inset:0; background:url('./assets/images/icesi-map.jpg') center/cover no-repeat;">
             <div style="position:absolute; top:20px; left:20px; right:20px; background:rgba(255,255,255,0.95); padding:12px; border-radius:12px;">
               <div style="font-weight:bold; color:#1e3a8a;">ICESI Campus Map</div>
               <div style="font-size:12px; color:#666;">Categoría: ${category || 'Seleccionar'}</div>

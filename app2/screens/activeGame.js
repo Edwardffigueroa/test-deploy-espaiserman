@@ -8,7 +8,7 @@ export default function renderActiveGame({ roomCode } = {}) {
       <button class="back-button" id="back-active"><div class="back-arrow"></div></button>
       <div class="main-content" style="gap:16px;">
         <div class="group4-container" style="margin-top:12px; text-align:center;">
-          <img src="/assets/images/Group 4.png" alt="Espaiserman" class="group4-image" style="max-width:220px;">
+          <img src="./assets/images/Group 4.png" alt="Espaiserman" class="group4-image" style="max-width:220px;">
         </div>
 
         <div style="display:flex; justify-content:center; margin-top:-12px;">
